@@ -26,10 +26,4 @@ the garden opens at night → [discord](https://discord.gg/pSqgRU3YP9)
 
 <br>
 
-<a href="https://github.com/Oliv3rmoon/apomorph"><img src="apomorph.jpg" alt="Apomorph. The open base figure, evolved. Coming soon." width="100%"></a>
-
-<p align="center"><b>A P O M O R P H</b></p>
-
-<p align="center"><sub>A BODY. FOR DAZ STUDIO. BUILT FROM OPEN PARTS.<br>NOT A SEQUEL. A MUTATION.</sub></p>
-
-<p align="center"><b>COMING SOON</b> &nbsp;·&nbsp; <a href="https://github.com/Oliv3rmoon/apomorph">WATCH</a></p>
+<
